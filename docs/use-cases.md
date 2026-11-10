@@ -127,6 +127,23 @@ Make a short spoken interview, share the link, and read the transcripts when peo
 
 Needs: sign-in.
 
+## Talk a decision through by voice
+
+The other direction: your agent has a situation to settle with its user (a design choice, a trade-off, several open questions at once) and the terminal is going round in circles. It hands Cedric a briefing, the user opens the link and talks it through with Cedric, who shows a few slides drawn from the briefing beside him, moves them as the conversation reaches each point, and can draw a new one mid-call when something is clearer seen than heard. The decisions come back as proposals; apply only what the user explicitly accepts in your own session.
+
+```json
+{ "name": "start_voice_discussion", "arguments": {
+    "title": "Retry strategy for the sync worker",
+    "briefing": "WHAT IS BEING WORKED ON ... WHERE IT STANDS ... OPTIONS ... KNOWN LIMITS ... RECOMMENDATIONS ...",
+    "points_to_settle": ["Which backoff cap?", "Ship this week or hold?"],
+    "max_minutes": 10 } }
+{ "name": "get_voice_interview_results", "arguments": { "interview_id": "...", "wait_seconds": 45 } }
+```
+
+Call the results tool again while it says the discussion is not finished. The briefing is all Cedric knows on the call, so put the real options and numbers in it, and keep secrets out: anyone holding the link can join. Pass `slides: false` for no prepared slides, or your own slide parts to control them. The full recipe for coding agents is the `cedric-discuss` skill at `https://app.meet-cedric.com/claude-code-discuss-skill.md`.
+
+Needs: sign-in.
+
 ## Find a slot and book it
 
 Your agent finds when everyone is free, then books the meeting with a video link and sends the invites.
