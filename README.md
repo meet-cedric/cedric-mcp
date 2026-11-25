@@ -14,6 +14,10 @@
   <a href="https://app.meet-cedric.com">Start free</a>
 </p>
 
+<p align="center">
+  <a href="https://glama.ai/mcp/connectors/io.github.meet-cedric/cedric"><img src="https://glama.ai/mcp/connectors/io.github.meet-cedric/cedric/badges/score.svg" alt="Cedric MCP connector"></a>
+</p>
+
 [Cedric](https://meet-cedric.com) is an AI employee for Slack, Telegram and Discord. He [joins your meetings](https://meet-cedric.com/docs/cedric-in-meetings), works in the tools you connect ([HubSpot](https://meet-cedric.com/integrations/hubspot), [Notion](https://meet-cedric.com/integrations/notion), [Gmail](https://meet-cedric.com/integrations/gmail), [Google Calendar](https://meet-cedric.com/integrations/google-calendar), [Linear](https://meet-cedric.com/integrations/linear), [GitHub](https://meet-cedric.com/integrations/github), [Stripe](https://meet-cedric.com/integrations/stripe) and [3,000+ more](https://meet-cedric.com/integrations)) and [asks before anything is sent or changed](https://meet-cedric.com/docs/how-approvals-work).
 
 This repo is how you reach him from code. Cedric is a remote MCP server, so Claude Code, Cursor, VS Code, Claude, ChatGPT, Codex CLI, Gemini CLI, Windsurf or your own agent can use his 129 tools: team memory, channels, connected apps, meetings, files, workflows and scheduling. Your agent is the brain; Cedric is the hands.
