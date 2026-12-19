@@ -4,6 +4,8 @@
 
 <h1 align="center">Cedric MCP server</h1>
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-meet-cedric-cedric-mcp-c9fc5bf6/badge.svg)](https://www.tensorblock.co/mcp/servers/github-meet-cedric-cedric-mcp-c9fc5bf6)
+
 <p align="center">
   The AI employee that lives where your team talks, as a remote MCP server.<br>
   <a href="https://meet-cedric.com">Website</a> ·
